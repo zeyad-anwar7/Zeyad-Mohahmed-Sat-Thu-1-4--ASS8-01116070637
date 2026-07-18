@@ -1,0 +1,81 @@
+
+.hover-x{
+    transition: all 0.2 ease !important;
+}
+.hover-x:hover{
+    color: #F54900 !important;
+}
+
+
+
+
+.object-fit-cover {
+  object-fit: cover;
+}
+.nav-tabs .nav-link {
+  background: none !important;
+}
+.nav-tabs .nav-link:focus, .nav-tabs .nav-link:hover {
+  border-color: transparent;
+  color: #ff4e50 !important;
+}
+.tab-content::-webkit-scrollbar {
+  width: 6px;
+}
+.tab-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+.tab-content::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+.tab-content::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+
+
+
+
+
+.btn-light {
+    background-color: #FFEDD4 !important;
+    color: #FF5D00 !important;
+    border: none;
+    transition: all 0.2s ease !important;
+}
+
+.btn-light:hover {
+    background-color: #FFD6A7 !important;
+}
+
+
+.nav-item{
+  font-size: 13px !important;
+  padding-bottom: 15px !important;
+   background-color: transparent !important;
+    border: 2px solid transparent !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease !important;
+}
+
+.nav-item:hover{
+    background-color: #FFEDD4  !important;
+    border-bottom: 3px solid #FF5D00 !important;
+}
+
+
+.view{
+  margin-top: 20px;
+  border: #FFF9EC solid !important;
+  border-radius: 15px !important;
+  background-color: #FFF9EC !important;
+  border-style: none !important;
+  padding-top : 25px  !important;
+  padding-bottom : 25px  !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+}
+
+

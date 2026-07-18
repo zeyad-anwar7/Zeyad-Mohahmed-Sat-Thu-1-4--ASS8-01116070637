@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="icon" href="">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>What's For Dinner</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white  py-3"
+        style="border-bottom: #FFF3E8 2px solid !important;">
+        <div class="container-fluid px-4">
+
+            <a class="navbar-brand d-flex align-items-center" href="#" style="padding-left: 130px;">
+                <div class="rounded-circle d-flex align-items-center justify-content-center text-white me-3"
+                    style="width: 50px; height: 50px; background: linear-gradient(135deg, #FF5D00, #FE4525 );">
+                    <i class="fa-solid fa-utensils fs-4"></i>
+                </div>
+                <div>
+                    <span class="d-block fw-bold text-dark lh-sm fs-4">What's For Dinner</span>
+                    <small class="text-muted fs-6">Your daily meal inspiration</small>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav" style="padding-right: 120px;">
+                <div class="d-flex align-items-center gap-4 ms-auto mt-3 mt-lg-0">
+
+                    <a href="#" class="text-secondary fs-4 hover-x">
+                        <i class="fa-solid fa-bookmark"></i>
+                    </a>
+
+                    <a href="#" class="text-secondary fs-4 hover-x">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </a>
+
+                    <a href="#" class="text-secondary fs-4 hover-x">
+                        <i class="fa-solid fa-gear"></i>
+                    </a>
+
+                    <a href="#" class="d-block text-decoration-none">
+                        <img src="images/avatar-2.jpg" alt="Profile"
+                            class="rounded-circle border border-2 border-warning"
+                            style="width: 45px; height: 45px; object-fit: cover;">
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+
+
+
+
+
+    <div class="pt-4" style="background-color: #FFFBEA; min-height: 100vh;">
+        <div class="card border-0 shadow-sm overflow-hidden"
+            style="border-radius: 20px; max-width: 1140px; margin: 0 auto;">
+            <div class="row g-0">
+
+
+                <div class="col-md-5 position-relative d-flex flex-column justify-content-between p-3"
+                    style="min-height: 450px;">
+                    <img  src="images/Quick-Chicken-Stir-Fry-square-FS.jpg" alt="Chicken Stir-Fry" id="recipe-img"
+                        class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover" style="z-index: 1;">
+
+                    <div class="position-relative" style="z-index: 2;">
+                        <span
+                            class="badge bg-white text-dark rounded-pill px-3 py-2 shadow-sm d-inline-flex align-items-center gap-1">
+                            <i class="fa-solid fa-star text-warning"></i>
+                            <span class="fw-bold">4.5</span>
+                            <span class="text-muted small">(324 reviews)</span>
+                        </span>
+                    </div>
+
+
+                    <div class="bg-white p-3 rounded-4 shadow-sm position-relative" style="z-index: 2;">
+                        <div class="row text-center g-0">
+                            <div class="col-4 border-end">
+                                <i class="fa-solid fa-clock mb-1 fs-5" style="color: #FF5D00 !important;"></i>
+                                <div class="text-muted small" style="font-size: 0.75rem;">Prep Time</div>
+                                <div class="fw-bold text-dark small">15 min</div>
+                            </div>
+                            <div class="col-4 border-end">
+                                <i class="fa-solid fa-fire mb-1 fs-5" style="color: #FB2C36 !important;"></i>
+                                <div class="text-muted small" style="font-size: 0.75rem;">Cook Time</div>
+                                <div class="fw-bold text-dark small">15 min</div>
+                            </div>
+                            <div class="col-4">
+                                <i class="fa-solid fa-users mb-1 fs-5" style="color: #2B7FFF !important;"></i>
+                                <div class="text-muted small" style="font-size: 0.75rem;">Servings</div>
+                                <div class="fw-bold text-dark small">4 people</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-7 p-4 p-lg-5 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex gap-2 mb-3">
+                            <span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-1">Easy</span>
+                            <span
+                                class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-1">Asian</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h1 class="fw-bold text-dark m-0 h2" id="recipe-title" >Chicken Stir-Fry</h1>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-light rounded-3"><i class="fa-solid fa-bookmark"></i></button>
+                                <button class="btn btn-light rounded-3"><i class="fa-solid fa-share-nodes"></i></button>
+                            </div>
+                        </div>
+                        <p class="text-muted mb-4">Quick and healthy stir-fry with colorful vegetables</p>
+                        <div id="alert-container"></div>
+                    </div>
+
+                    <ul class="nav nav-tabs" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active small fw-bold text-secondary" id="home-tab"
+                                data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab"
+                                aria-controls="home-tab-pane" aria-selected="true">
+                                <i class="fa-solid fa-list-check"></i> Ingredients
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link small fw-bold text-secondary" id="profile-tab" data-bs-toggle="tab"
+                                data-bs-target="#profile-tab-pane" type="button" role="tab"
+                                aria-controls="profile-tab-pane" aria-selected="false">
+                                <i class="fa-solid fa-book-open"></i> Instructions
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link small fw-bold text-secondary" id="contact-tab" data-bs-toggle="tab"
+                                data-bs-target="#contact-tab-pane" type="button" role="tab"
+                                aria-controls="contact-tab-pane" aria-selected="false">
+                                <i class="fa-solid fa-chart-pie"></i> Nutrition
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link small fw-bold text-secondary" id="disabled-tab" data-bs-toggle="tab"
+                                data-bs-target="#disabled-tab-pane" type="button" role="tab"
+                                aria-controls="disabled-tab-pane" aria-selected="false">
+                                <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+                            </button>
+                        </li>
+                    </ul>
+
+                  <div class="tab-content" id="myTabContent">
+
+    <div class="tab-pane fade show active view mt-3 pe-2" id="home-tab-pane" role="tabpanel"
+        aria-labelledby="home-tab" tabindex="0" style="max-height: 340px; overflow-y: auto; overflow-x: hidden;">
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">1</span>
+            </div>
+            <span class="text-secondary ms-2">500g chicken breast, sliced</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">2</span>
+            </div>
+            <span class="text-secondary ms-2">2 bell peppers, sliced</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">3</span>
+            </div>
+            <span class="text-secondary ms-2">1 broccoli head, florets</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">4</span>
+            </div>
+            <span class="text-secondary ms-2">2 carrots, julienned</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">5</span>
+            </div>
+            <span class="text-secondary ms-2">3 tablespoons soy sauce</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">6</span>
+            </div>
+            <span class="text-secondary ms-2">2 tablespoons oyster sauce</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">7</span>
+            </div>
+            <span class="text-secondary ms-2">1 tablespoon sesame oil</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">8</span>
+            </div>
+            <span class="text-secondary ms-2">2 cloves garlic, minced</span>
+        </div>
+
+        <div class="d-flex pt-3">
+            <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                style="width: 25px; height: 25px; background: linear-gradient(135deg, #FF5D00, #FE4525 ); min-width: 25px;">
+                <span class="fw-bold small">9</span>
+            </div>
+            <span class="text-secondary ms-2">Fresh ginger, grated</span>
+        </div>
+    </div>
+
+    <div class="tab-pane fade mt-3 pe-2" id="profile-tab-pane" role="tabpanel"
+        aria-labelledby="profile-tab" tabindex="0" style="max-height: 300px; overflow-y: auto; overflow-x: hidden;">
+        <div class="d-flex mb-3">
+            <div class="rounded-3 text-white d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px; background: linear-gradient(135deg, #FF6900, #FF6900 ); min-width: 40px;">
+                <span class="fw-bold">1</span>
+            </div>
+            <div class="ps-2 pt-1">
+                <span class="text-secondary">Mix soy sauce, oyster sauce, and sesame oil for the sauce.</span>
+            </div>
+        </div>
+        <div class="d-flex mb-3">
+            <div class="rounded-3 text-white d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px; background: linear-gradient(135deg, #FF6900, #FF6900 ); min-width: 40px;">
+                <span class="fw-bold">2</span>
+            </div>
+            <div class="ps-2 pt-1">
+                <span class="text-secondary">Heat wok over high heat with oil. Cook chicken until golden.</span>
+            </div>
+        </div>
+        <div class="d-flex mb-3">
+            <div class="rounded-3 text-white d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px; background: linear-gradient(135deg, #FF6900, #FF6900 ); min-width: 40px;">
+                <span class="fw-bold">3</span>
+            </div>
+            <div class="ps-2 pt-1">
+                <span class="text-secondary">Add more oil if needed. Stir-fry garlic and ginger for 30 seconds.</span>
+            </div>
+        </div>
+        <div class="d-flex mb-3">
+            <div class="rounded-3 text-white d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px; background: linear-gradient(135deg, #FF6900, #FF6900 ); min-width: 40px;">
+                <span class="fw-bold">4</span>
+            </div>
+            <div class="ps-2 pt-1">
+                <span class="text-secondary">Add vegetables, starting with hardest ones. Cook for 3-4 minutes.</span>
+            </div>
+        </div>
+        <div class="d-flex mb-3">
+            <div class="rounded-3 text-white d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px; background: linear-gradient(135deg, #FF6900, #FF6900 ); min-width: 40px;">
+                <span class="fw-bold">5</span>
+            </div>
+            <div class="ps-2 pt-1">
+                <span class="text-secondary">Return chicken to wok, add bell peppers and sauce. Toss for 2 minutes.</span>
+            </div>
+        </div>
+        <div class="d-flex mb-3">
+            <div class="rounded-3 text-white d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px; background: linear-gradient(135deg, #FF6900, #FF6900 ); min-width: 40px;">
+                <span class="fw-bold">6</span>
+            </div>
+            <div class="ps-2 pt-1">
+                <span class="text-secondary">Serve immediately over steamed rice or noodles.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-pane fade mt-3" id="contact-tab-pane" role="tabpanel"
+        aria-labelledby="contact-tab" tabindex="0">
+        <div class="row g-3">
+            <div class="col-6">
+                <div class="d-flex align-items-center justify-content-between p-3 border-0 rounded-3"
+                    style="background-color: #F9FAFB !important;">
+                    <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center justify-content-center text-warning bg-warning bg-opacity-10 rounded me-3"
+                            style="width: 40px; height: 40px;">
+                            <i class="fa-solid fa-fire fs-5"></i>
+                        </div>
+                        <span class="text-secondary fw-medium">Calories</span>
+                    </div>
+                    <span class="fw-bold text-dark fs-5">320 kcal</span>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="d-flex align-items-center justify-content-between p-3 border-0 rounded-3"
+                    style="background-color: #F9FAFB !important;">
+                    <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center justify-content-center text-primary bg-primary bg-opacity-10 rounded me-3"
+                            style="width: 40px; height: 40px;">
+                            <i class="fa-solid fa-dumbbell fs-5"></i>
+                        </div>
+                        <span class="text-secondary fw-medium">Protein</span>
+                    </div>
+                    <span class="fw-bold text-dark fs-5">34g</span>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="d-flex align-items-center justify-content-between p-3 border-0 rounded-3"
+                    style="background-color: #F9FAFB !important;">
+                    <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center justify-content-center text-warning bg-opacity-10 rounded me-3"
+                            style="width: 40px; height: 40px; color: #cc9900;">
+                            <i class="fa-solid fa-wheat-awn fs-5"></i>
+                        </div>
+                        <span class="text-secondary fw-medium">Carbohydrates</span>
+                    </div>
+                    <span class="fw-bold text-dark fs-5">18g</span>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="d-flex align-items-center justify-content-between p-3 border-0 rounded-3"
+                    style="background-color: #F9FAFB !important;">
+                    <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center justify-content-center text-danger bg-danger bg-opacity-10 rounded me-3"
+                            style="width: 40px; height: 40px;">
+                            <i class="fa-solid fa-droplet fs-5"></i>
+                        </div>
+                        <span class="text-secondary fw-medium">Fat</span>
+                    </div>
+                    <span class="fw-bold text-dark fs-5">12g</span>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="d-flex align-items-center justify-content-between p-3 border-0 rounded-3"
+                    style="background-color: #F9FAFB !important;">
+                    <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center justify-content-center text-success bg-success bg-opacity-10 rounded me-3"
+                            style="width: 40px; height: 40px;">
+                            <i class="fa-solid fa-seedling fs-5"></i>
+                        </div>
+                        <span class="text-secondary fw-medium">Fiber</span>
+                    </div>
+                    <span class="fw-bold text-dark fs-5">5g</span>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="d-flex align-items-center justify-content-between p-3 border-0 rounded-3"
+                    style="background-color: #F9FAFB !important;">
+                    <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center justify-content-center text-info bg-info bg-opacity-10 rounded me-3"
+                            style="width: 40px; height: 40px;">
+                            <i class="fa-solid fa-cube fs-5"></i>
+                        </div>
+                        <span class="text-secondary fw-medium">Sodium</span>
+                    </div>
+                    <span class="fw-bold text-dark fs-5">840mg</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-pane fade mt-3" id="disabled-tab-pane" role="tabpanel"
+        aria-labelledby="disabled-tab" tabindex="0">
+
+        <div class="p-3 border-1 rounded-2" style="background-color: #FFFBEB !important; border-left:3px solid #E17303 !important; border-radius: 8px;">
+            <div class="d-flex mb-2">
+                <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                    style="width: 25px; height: 25px; background: linear-gradient(135deg, #E17303,#E17303 ); min-width: 25px;">
+                    <span class="fw-bold small"><i class="fa-solid fa-check"></i></span>
+                </div>
+                <span class="text-secondary ms-2">Cut all ingredients before starting to cook</span>
+            </div>
+        </div>     
+        
+        <div class="p-3 border-1 rounded-2 mt-3" style="background-color: #FFFBEB !important; border-left:3px solid #E17303 !important; border-radius: 8px;">
+            <div class="d-flex mb-2">
+                <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                    style="width: 25px; height: 25px; background: linear-gradient(135deg, #E17303,#E17303 ); min-width: 25px;">
+                    <span class="fw-bold small"><i class="fa-solid fa-check"></i></span>
+                </div>
+                <span class="text-secondary ms-2">Keep heat high for authentic stir-fry texture</span>
+            </div>
+        </div>                     
+        
+        <div class="p-3 border-1 rounded-2 mt-3" style="background-color: #FFFBEB !important; border-left:3px solid #E17303 !important; border-radius: 8px;">
+            <div class="d-flex mb-2">
+                <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                    style="width: 25px; height: 25px; background: linear-gradient(135deg, #E17303,#E17303 ); min-width: 25px;">
+                    <span class="fw-bold small"><i class="fa-solid fa-check"></i></span>
+                </div>
+                <span class="text-secondary ms-2">Don't overcrowd the wok or vegetables will steam</span>
+            </div>
+        </div>   
+        
+        <div class="p-3 border-1 rounded-2 mt-3" style="background-color: #FFFBEB !important; border-left:3px solid #E17303 !important; border-radius: 8px;">
+            <div class="d-flex mb-2">
+                <div class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                    style="width: 25px; height: 25px; background: linear-gradient(135deg, #E17303,#E17303 ); min-width: 25px;">
+                    <span class="fw-bold small"><i class="fa-solid fa-check"></i></span>
+                </div>
+                <span class="text-secondary ms-2">Add cashews or peanuts for extra crunch</span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+                     <hr class="mt-4 ">
+
+
+                        <button class="btn btn-warning text-white fw-bold py-3 w-75 rounded-3 mt-2" id="next-recipe-btn"
+                            style="background: linear-gradient(135deg, #ff4e50, #f9d423); border: none;">
+                            <i class="fa-solid fa-arrows-rotate pe-2"></i> Try Another Recipe
+                        </button>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"> </script>
+    <script src="js/index.js"> </script>
+
+
+</body>
+
+</html>
+
+
